@@ -40,7 +40,7 @@ requirements:
       then:
         - python
         - cross-python_${{ target_platform }}
-        - maturin >=1.7,<2.0
+        - maturin >=1.8,<2.0
   host:
     - python
     - if: is_abi3
